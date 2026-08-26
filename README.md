@@ -104,7 +104,7 @@ It stays out of the way for docs, prose, config, commit messages, research, and 
 
 ## It scales
 
-Running nine phases on a typo fix is how a skill like this dies in week two. It sizes the task first and says out loud which size it chose:
+It sizes the task first and says out loud which size it chose:
 
 | Task | What runs |
 |---|---|
